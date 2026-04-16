@@ -29,7 +29,7 @@ model = genai.GenerativeModel("gemini-3-flash-preview") # Stable model use karei
 # -------------------------
 # PDF LOADING FUNCTION
 # -------------------------
-pdfpath=r"E:\RAG_MODEL\A82421765564 (7).pdf"
+pdfpath = input("Enter File Path : ").strip().replace('"', '')
 
 loader=PyPDFLoader(pdfpath)
 docs = loader.load()
